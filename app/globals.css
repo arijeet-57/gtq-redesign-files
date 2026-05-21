@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #F7F8FA;
+  --surface: #FFFFFF;
+  --border: #E6EAF0;
+  --text: #0A0E14;
+  --text-muted: #5A6473;
+  --hazard: #E5551A;
+}
+
+.dark {
+  --bg: #0A0E14;
+  --surface: #11161D;
+  --border: #1E2630;
+  --text: #E6EAF0;
+  --text-muted: #8A95A5;
+  --hazard: #FF6A2C;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Hairline rules used throughout the engineering-brief aesthetic */
+.hairline {
+  border-color: var(--border);
+}
+
+/* Focus ring — accessible across both themes */
+:where(a, button, [role="button"], input, textarea, select):focus-visible {
+  outline: 2px solid var(--hazard);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Reticle-style underline tick for nav items */
+.nav-tick {
+  position: relative;
+}
+.nav-tick::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 1px;
+  background: var(--hazard);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.nav-tick[data-active="true"]::after,
+.nav-tick:hover::after {
+  transform: scaleX(1);
+}
