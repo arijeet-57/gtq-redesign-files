@@ -57,9 +57,9 @@ export function CTABand() {
 
           <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
             <motion.a
-              href="mailto:procurement@gtqdefencesystems.com"
+              href="/contact#procurement"
               whileTap={{ scale: 0.97 }}
-              className="group relative inline-flex h-12 items-center justify-center gap-2 overflow-hidden rounded-sm border border-hazard/60 bg-hazard/35 px-7 text-[13.5px] font-medium tracking-tightish text-bone-100 shadow-[0_8px_30px_-12px_rgba(255,106,44,0.55)] backdrop-blur-xl backdrop-saturate-150 transition-all duration-300 ease-crisp hover:border-hazard/80 hover:bg-hazard/55"
+              className="group relative inline-flex h-12 items-center justify-center gap-2 overflow-hidden rounded-sm border border-hazard/60 bg-hazard/35 px-7 text-[13.5px] font-medium tracking-tightish text-bone-100 shadow-[0_8px_30px_-12px_rgba(57,211,83,0.55)] backdrop-blur-xl backdrop-saturate-150 transition-all duration-300 ease-crisp hover:border-hazard/80 hover:bg-hazard/55"
             >
               <span
                 aria-hidden="true"
@@ -77,7 +77,7 @@ export function CTABand() {
               />
             </motion.a>
             <motion.a
-              href="mailto:partnerships@gtqdefencesystems.com"
+              href="/contact#partnerships"
               whileTap={{ scale: 0.97 }}
               className="group relative inline-flex h-12 items-center justify-center gap-2 overflow-hidden rounded-sm border border-white/20 bg-white/10 px-7 text-[13.5px] font-medium tracking-tightish text-ink-950 backdrop-blur-xl backdrop-saturate-150 transition-all duration-300 ease-crisp hover:border-white/35 hover:bg-white/20 dark:border-white/15 dark:bg-white/[0.06] dark:text-bone-100 dark:hover:border-white/25 dark:hover:bg-white/[0.12]"
             >
@@ -88,7 +88,7 @@ export function CTABand() {
               <span className="relative z-10">Partnerships</span>
             </motion.a>
             <a
-              href="mailto:press@gtqdefencesystems.com"
+              href="/contact#press"
               className="ml-1 text-[13px] font-medium text-bone-700 underline decoration-bone-300 underline-offset-4 transition-colors duration-200 ease-crisp hover:text-hazard hover:decoration-hazard dark:text-bone-400 dark:decoration-ink-600"
             >
               Press enquiries →

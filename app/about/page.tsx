@@ -92,7 +92,7 @@ export default function AboutPage() {
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0"
-          style={{ backgroundImage: "radial-gradient(circle, rgba(255,106,44,0.04) 1px, transparent 1px)", backgroundSize: "36px 36px" }}
+          style={{ backgroundImage: "radial-gradient(circle, rgba(57,211,83,0.04) 1px, transparent 1px)", backgroundSize: "36px 36px" }}
         />
         <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-ink-950 to-transparent" />
 
@@ -128,7 +128,7 @@ export default function AboutPage() {
       </section>
 
       {/* ── Mission & Vision ── */}
-      <section className="border-t border-ink-700/50 py-24 sm:py-28">
+      <section id="mission" className="border-t border-ink-700/50 py-24 sm:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-16">
 
@@ -159,7 +159,7 @@ export default function AboutPage() {
       </section>
 
       {/* ── Strategic goals ── */}
-      <section className="border-t border-ink-700/50 py-24 sm:py-28">
+      <section id="goals" className="border-t border-ink-700/50 py-24 sm:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <motion.p initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }} transition={{ duration: 0.5 }}
@@ -187,7 +187,7 @@ export default function AboutPage() {
       </section>
 
       {/* ── Operating principles ── */}
-      <section className="border-t border-ink-700/50 py-24 sm:py-28">
+      <section id="values" className="border-t border-ink-700/50 py-24 sm:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <motion.p initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }} transition={{ duration: 0.5 }}
@@ -215,7 +215,7 @@ export default function AboutPage() {
       </section>
 
       {/* ── Leadership ── */}
-      <section className="border-t border-ink-700/50 py-24 sm:py-28">
+      <section id="leadership" className="border-t border-ink-700/50 py-24 sm:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <motion.p initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }} transition={{ duration: 0.5 }}
@@ -248,7 +248,7 @@ export default function AboutPage() {
       </section>
 
       {/* ── Timeline ── */}
-      <section className="border-t border-ink-700/50 py-24 sm:py-28">
+      <section id="timeline" className="border-t border-ink-700/50 py-24 sm:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <motion.p initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }} transition={{ duration: 0.5 }}
@@ -268,7 +268,7 @@ export default function AboutPage() {
               >
                 <span aria-hidden="true"
                   className="absolute -left-[37px] top-1.5 h-2.5 w-2.5 border border-hazard/60 bg-ink-950"
-                  style={{ boxShadow: "0 0 6px 1px rgba(255,106,44,0.25)" }}
+                  style={{ boxShadow: "0 0 6px 1px rgba(57,211,83,0.25)" }}
                 />
                 <p className="font-mono text-[10.5px] uppercase tracking-widish text-hazard/70">{m.year}</p>
                 <h3 className="mt-1 text-[17px] font-medium text-bone-200">{m.label}</h3>

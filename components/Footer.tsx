@@ -98,43 +98,6 @@ export function Footer() {
           </div>
         </motion.div>
 
-        {/* Newsletter strip */}
-        <div className="flex flex-col gap-4 border-b border-bone-200 py-8 sm:flex-row sm:items-center sm:justify-between dark:border-ink-700">
-          <div>
-            <p className="font-mono text-[10.5px] uppercase tracking-widish text-bone-500">
-              Defence-tech briefings · occasional
-            </p>
-            <p className="mt-1 text-[14px] text-ink-950 dark:text-bone-200">
-              Quarterly notes from the field. No hype, no spam.
-            </p>
-          </div>
-          <form
-            className="flex w-full max-w-md items-center gap-2"
-            onSubmit={(e) => e.preventDefault()}
-          >
-            <label htmlFor="nl-email" className="sr-only">
-              Email
-            </label>
-            <input
-              id="nl-email"
-              type="email"
-              required
-              placeholder="you@unit.in"
-              className="h-11 flex-1 rounded-sm border border-bone-200 bg-transparent px-3 text-[13.5px] text-ink-950 placeholder:text-bone-500 focus:border-hazard dark:border-ink-700 dark:text-bone-100"
-            />
-            <button
-              type="submit"
-              className="group relative inline-flex h-11 items-center justify-center overflow-hidden rounded-sm border border-hazard/60 bg-hazard/35 px-5 text-[12.5px] font-medium uppercase tracking-widish text-bone-100 backdrop-blur-xl transition-all duration-300 ease-crisp hover:border-hazard/80 hover:bg-hazard/55"
-            >
-              <span
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/60 to-transparent"
-              />
-              <span className="relative z-10">Subscribe</span>
-            </button>
-          </form>
-        </div>
-
         {/* Bottom row */}
         <div className="flex flex-col items-start justify-between gap-3 py-8 font-mono text-[11px] uppercase tracking-widish text-bone-500 sm:flex-row sm:items-center">
           <p>© 2025–2026 GTQ Defence Systems Pvt. Ltd. · All rights reserved.</p>

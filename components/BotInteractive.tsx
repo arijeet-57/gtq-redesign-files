@@ -105,7 +105,7 @@ export function BotInteractive() {
         className="pointer-events-none absolute inset-x-0 bottom-[2%] mx-auto h-32 w-[70%] rounded-[50%] opacity-70 blur-3xl"
         style={{
           background:
-            "radial-gradient(ellipse at center, rgba(255,106,44,0.45) 0%, rgba(255,43,214,0.18) 40%, transparent 70%)",
+            "radial-gradient(ellipse at center, rgba(57,211,83,0.45) 0%, rgba(57,211,83,0.12) 40%, transparent 70%)",
         }}
       />
 
@@ -140,9 +140,9 @@ export function BotInteractive() {
               // Stacked drop-shadows trace the PNG alpha — tight hazard rim,
               // wider hazard halo, then a soft dark ground shadow for weight.
               filter: [
-                "drop-shadow(0 0 5px rgba(255,106,44,0.42))",
-                "drop-shadow(0 0 16px rgba(255,106,44,0.25))",
-                "drop-shadow(0 0 36px rgba(255,106,44,0.14))",
+                "drop-shadow(0 0 5px rgba(57,211,83,0.42))",
+                "drop-shadow(0 0 16px rgba(57,211,83,0.25))",
+                "drop-shadow(0 0 36px rgba(57,211,83,0.14))",
                 "drop-shadow(0 40px 60px rgba(0,0,0,0.55))",
               ].join(" "),
             }}

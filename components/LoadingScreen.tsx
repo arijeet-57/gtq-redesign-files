@@ -40,7 +40,7 @@ export function LoadingScreen({ onDone }: Props) {
       transition={{ duration: 0.6, ease: [0.4, 0, 0.2, 1] }}
       style={{
         backgroundImage:
-          "radial-gradient(circle, rgba(255,106,44,0.045) 1px, transparent 1px)",
+          "radial-gradient(circle, rgba(57,211,83,0.045) 1px, transparent 1px)",
         backgroundSize: "36px 36px",
       }}
     >
@@ -66,7 +66,7 @@ export function LoadingScreen({ onDone }: Props) {
         className="pointer-events-none absolute inset-x-0 h-px"
         style={{
           background:
-            "linear-gradient(90deg, transparent, rgba(255,106,44,0.55) 40%, rgba(255,106,44,0.55) 60%, transparent)",
+            "linear-gradient(90deg, transparent, rgba(57,211,83,0.55) 40%, rgba(57,211,83,0.55) 60%, transparent)",
         }}
         initial={{ top: "0%" }}
         animate={{ top: "105%" }}
@@ -89,8 +89,8 @@ export function LoadingScreen({ onDone }: Props) {
             className="absolute inset-0 rounded-full"
             style={{
               border: "1.5px solid transparent",
-              borderTopColor: "rgba(255,106,44,0.85)",
-              borderRightColor: "rgba(255,106,44,0.25)",
+              borderTopColor: "rgba(57,211,83,0.85)",
+              borderRightColor: "rgba(57,211,83,0.25)",
             }}
           />
           {/* Counter-spinning inner arc */}
@@ -100,8 +100,8 @@ export function LoadingScreen({ onDone }: Props) {
             className="absolute inset-[10px] rounded-full"
             style={{
               border: "1px solid transparent",
-              borderBottomColor: "rgba(255,106,44,0.6)",
-              borderLeftColor: "rgba(255,106,44,0.15)",
+              borderBottomColor: "rgba(57,211,83,0.6)",
+              borderLeftColor: "rgba(57,211,83,0.15)",
             }}
           />
           {/* Static crosshair */}
@@ -117,7 +117,7 @@ export function LoadingScreen({ onDone }: Props) {
           <motion.div
             animate={{ opacity: [1, 0.25, 1], scale: [1, 1.4, 1] }}
             transition={{ duration: 1.4, repeat: Infinity, ease: "easeInOut" }}
-            className="h-2 w-2 rounded-full bg-hazard shadow-[0_0_8px_2px_rgba(255,106,44,0.6)]"
+            className="h-2 w-2 rounded-full bg-hazard shadow-[0_0_8px_2px_rgba(57,211,83,0.6)]"
           />
         </motion.div>
 
@@ -141,7 +141,7 @@ export function LoadingScreen({ onDone }: Props) {
           Build to{" "}
           <motion.span
             initial={{ color: "#E6EAF0" }}
-            animate={{ color: "#FF6A2C" }}
+            animate={{ color: "#39D353" }}
             transition={{ delay: 0.9, duration: 0.4 }}
           >
             Protect
@@ -162,7 +162,7 @@ export function LoadingScreen({ onDone }: Props) {
             animate={{ width: "100%" }}
             transition={{ delay: 0.7, duration: 4.4, ease: "easeInOut" }}
             style={{
-              boxShadow: "0 0 8px 1px rgba(255,106,44,0.5)",
+              boxShadow: "0 0 8px 1px rgba(57,211,83,0.5)",
             }}
           />
         </motion.div>
@@ -196,7 +196,7 @@ export function LoadingScreen({ onDone }: Props) {
         <motion.span
           animate={{ opacity: [1, 0.1, 1] }}
           transition={{ duration: 0.9, repeat: Infinity, ease: "easeInOut" }}
-          className="h-[5px] w-[5px] rounded-full bg-hazard shadow-[0_0_6px_1px_rgba(255,106,44,0.5)]"
+          className="h-[5px] w-[5px] rounded-full bg-hazard shadow-[0_0_6px_1px_rgba(57,211,83,0.5)]"
         />
         <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-bone-700">
           Initialising Mbotics Platform

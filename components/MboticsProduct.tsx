@@ -174,7 +174,7 @@ export function MboticsProduct() {
                   {/* Solid dot */}
                   <span
                     aria-hidden="true"
-                    className="relative block h-3.5 w-3.5 rounded-full bg-hazard ring-4 ring-hazard/30 shadow-[0_0_18px_rgba(255,106,44,0.85)]"
+                    className="relative block h-3.5 w-3.5 rounded-full bg-hazard ring-4 ring-hazard/30 shadow-[0_0_18px_rgba(57,211,83,0.85)]"
                   />
                   {/* Crosshair lines */}
                   <svg
@@ -310,7 +310,7 @@ export function MboticsProduct() {
                       whileTap={{ scale: 0.97 }}
                       className={`group relative flex w-full items-center gap-3 overflow-hidden rounded-sm border px-4 py-3 text-left transition-all duration-300 ease-crisp ${
                         isActive
-                          ? "border-hazard/70 bg-hazard/15 shadow-[0_8px_28px_-14px_rgba(255,106,44,0.6)]"
+                          ? "border-hazard/70 bg-hazard/15 shadow-[0_8px_28px_-14px_rgba(57,211,83,0.6)]"
                           : "border-bone-200 bg-bone-50/40 hover:border-hazard hover:bg-bone-50 dark:border-ink-700 dark:bg-ink-900/40 dark:hover:bg-ink-900"
                       }`}
                     >

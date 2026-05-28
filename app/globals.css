@@ -8,7 +8,7 @@
   --border: #E6EAF0;
   --text: #0A0E14;
   --text-muted: #5A6473;
-  --hazard: #E5551A;
+  --hazard: #28A83D;
 }
 
 .dark {
@@ -17,7 +17,7 @@
   --border: #1E2630;
   --text: #E6EAF0;
   --text-muted: #8A95A5;
-  --hazard: #FF6A2C;
+  --hazard: #39D353;
 }
 
 html {

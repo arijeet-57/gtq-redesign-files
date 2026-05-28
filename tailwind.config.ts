@@ -26,10 +26,10 @@ const config: Config = {
           700: "#5A6473",
         },
         hazard: {
-          DEFAULT: "#FF6A2C",
-          400: "#FF8754",
-          600: "#E5551A",
-          700: "#B8420F",
+          DEFAULT: "#39D353",
+          400: "#6EE888",
+          600: "#28A83D",
+          700: "#1A7A2B",
         },
         proc: {
           DEFAULT: "#0F4D7A",

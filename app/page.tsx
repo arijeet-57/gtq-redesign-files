@@ -8,8 +8,6 @@ import { Hero } from "@/components/Hero";
 import { SocialProof } from "@/components/SocialProof";
 import { FeatureCards } from "@/components/FeatureCards";
 import { MboticsProduct } from "@/components/MboticsProduct";
-import { TechDetail } from "@/components/TechDetail";
-import { OperatorConsole } from "@/components/OperatorConsole";
 import { Applications } from "@/components/Applications";
 import { BuiltInIndia } from "@/components/BuiltInIndia";
 import { CTABand } from "@/components/CTABand";
@@ -31,8 +29,6 @@ export default function HomePage() {
         <SocialProof />
         <FeatureCards />
         <MboticsProduct />
-        <TechDetail />
-        <OperatorConsole />
         <Applications />
         <BuiltInIndia />
         <CTABand />

@@ -144,7 +144,7 @@ export function Applications() {
                   <motion.span
                     layoutId="tab-pill"
                     transition={{ type: "spring", stiffness: 380, damping: 30 }}
-                    className="absolute inset-0 -z-10 rounded-sm border border-hazard/60 bg-hazard/35 shadow-[0_6px_22px_-12px_rgba(255,106,44,0.55)] backdrop-blur-xl"
+                    className="absolute inset-0 -z-10 rounded-sm border border-hazard/60 bg-hazard/35 shadow-[0_6px_22px_-12px_rgba(57,211,83,0.55)] backdrop-blur-xl"
                     aria-hidden="true"
                   />
                 )}

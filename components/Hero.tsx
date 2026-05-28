@@ -158,7 +158,7 @@ export function Hero() {
             <motion.a
               href="#contact"
               whileTap={{ scale: 0.97 }}
-              className="group relative inline-flex h-12 items-center justify-center gap-2 overflow-hidden rounded-sm border border-hazard/60 bg-hazard/40 px-6 text-[13.5px] font-medium tracking-tightish text-white shadow-[0_8px_30px_-12px_rgba(255,106,44,0.6)] backdrop-blur-xl backdrop-saturate-150 transition-all duration-300 ease-crisp hover:border-hazard/80 hover:bg-hazard/60 hover:shadow-[0_10px_36px_-10px_rgba(255,106,44,0.75)]"
+              className="group relative inline-flex h-12 items-center justify-center gap-2 overflow-hidden rounded-sm border border-hazard/60 bg-hazard/40 px-6 text-[13.5px] font-medium tracking-tightish text-white shadow-[0_8px_30px_-12px_rgba(57,211,83,0.6)] backdrop-blur-xl backdrop-saturate-150 transition-all duration-300 ease-crisp hover:border-hazard/80 hover:bg-hazard/60 hover:shadow-[0_10px_36px_-10px_rgba(57,211,83,0.75)]"
             >
               <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/60 to-transparent" />
               <span aria-hidden="true" className="pointer-events-none absolute inset-y-0 -left-1/2 w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/25 to-transparent transition-transform duration-700 ease-crisp group-hover:translate-x-[300%]" />
@@ -232,7 +232,7 @@ export function Hero() {
                 aria-label={`Go to slide ${i + 1}`}
                 className={`h-1.5 rounded-full transition-all duration-300 ${
                   i === current
-                    ? "w-5 bg-hazard shadow-[0_0_6px_1px_rgba(255,106,44,0.5)]"
+                    ? "w-5 bg-hazard shadow-[0_0_6px_1px_rgba(57,211,83,0.5)]"
                     : "w-1.5 bg-white/35 hover:bg-white/60"
                 }`}
               />
