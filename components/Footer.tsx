@@ -6,7 +6,7 @@ const COLS = [
   {
     h: "Company",
     items: [
-      { label: "About", href: "#about" },
+      { label: "About", href: "/about" },
       { label: "Mission", href: "#why" },
       { label: "Careers", href: "#contact" },
       { label: "Press kit", href: "#contact" },

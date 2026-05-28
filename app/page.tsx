@@ -1,3 +1,8 @@
+"use client";
+
+import { useState, useCallback } from "react";
+import { AnimatePresence } from "framer-motion";
+import { LoadingScreen } from "@/components/LoadingScreen";
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { SocialProof } from "@/components/SocialProof";
@@ -11,19 +16,28 @@ import { CTABand } from "@/components/CTABand";
 import { Footer } from "@/components/Footer";
 
 export default function HomePage() {
+  const [loading, setLoading] = useState(true);
+  const handleDone = useCallback(() => setLoading(false), []);
+
   return (
-    <main className="min-h-screen">
-      <Navbar />
-      <Hero />
-      <SocialProof />
-      <FeatureCards />
-      <MboticsProduct />
-      <TechDetail />
-      <OperatorConsole />
-      <Applications />
-      <BuiltInIndia />
-      <CTABand />
-      <Footer />
-    </main>
+    <>
+      <AnimatePresence>
+        {loading && <LoadingScreen onDone={handleDone} />}
+      </AnimatePresence>
+
+      <main className="min-h-screen">
+        <Navbar />
+        <Hero />
+        <SocialProof />
+        <FeatureCards />
+        <MboticsProduct />
+        <TechDetail />
+        <OperatorConsole />
+        <Applications />
+        <BuiltInIndia />
+        <CTABand />
+        <Footer />
+      </main>
+    </>
   );
 }

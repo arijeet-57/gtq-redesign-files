@@ -20,7 +20,7 @@ export function SocialProof() {
   return (
     <section
       aria-label="Ecosystem and affiliations"
-      className="relative border-y border-bone-200 bg-bone-50/60 py-12 sm:py-14 dark:border-ink-700 dark:bg-ink-900/40"
+      className="relative border-b border-ink-700/50 bg-ink-950 py-12 sm:py-14"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <motion.div
