@@ -109,13 +109,19 @@ export function Navbar() {
                 <a
                   key={item.href}
                   href={item.href}
-                  className={`relative text-[13px] font-medium tracking-tightish drop-shadow-[0_1px_4px_rgba(0,0,0,0.7)] transition-colors duration-75 after:absolute after:inset-x-0 after:-bottom-1 after:h-[2px] after:bg-hazard after:transition-none hover:text-white hover:after:scale-x-100 ${
-                    active
-                      ? "text-white after:scale-x-100"
-                      : "text-bone-400 after:scale-x-0"
+                  className={`group relative text-[13px] font-medium tracking-tightish drop-shadow-[0_1px_4px_rgba(0,0,0,0.7)] transition-colors duration-150 hover:text-white ${
+                    active ? "text-white" : "text-bone-400"
                   }`}
                 >
+                  <span
+                    aria-hidden="true"
+                    className={`mr-0.5 inline-block font-mono text-hazard transition-all duration-200 ease-crisp group-hover:translate-x-0 group-hover:opacity-100 ${active ? "translate-x-0 opacity-100" : "translate-x-1 opacity-0"}`}
+                  >[</span>
                   {item.label}
+                  <span
+                    aria-hidden="true"
+                    className={`ml-0.5 inline-block font-mono text-hazard transition-all duration-200 ease-crisp group-hover:translate-x-0 group-hover:opacity-100 ${active ? "translate-x-0 opacity-100" : "-translate-x-1 opacity-0"}`}
+                  >]</span>
                 </a>
               );
             })}
